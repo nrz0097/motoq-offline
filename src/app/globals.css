@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 99%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 158 82% 39%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 155 70% 96%;
+  --secondary-foreground: 160 84% 20%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 155 70% 96%;
+  --accent-foreground: 160 84% 20%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 25% 93%;
+  --input: 214.3 25% 93%;
+  --ring: 158 82% 39%;
+  --radius: 1rem;
+}
+
+.dark {
+  --background: 150 22% 5%;
+  --foreground: 210 20% 96%;
+  --card: 150 18% 9%;
+  --card-foreground: 210 20% 96%;
+  --popover: 150 18% 9%;
+  --popover-foreground: 210 20% 96%;
+  --primary: 158 72% 45%;
+  --primary-foreground: 150 30% 6%;
+  --secondary: 155 24% 14%;
+  --secondary-foreground: 158 70% 80%;
+  --muted: 150 16% 14%;
+  --muted-foreground: 215 16% 65%;
+  --accent: 155 24% 14%;
+  --accent-foreground: 158 70% 80%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 150 14% 17%;
+  --input: 150 14% 17%;
+  --ring: 158 72% 45%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html,
+  body {
+    overscroll-behavior: none;
+    overscroll-behavior-y: none;
+  }
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.mobile-container {
+  @apply mx-auto min-h-screen flex flex-col;
+  max-width: 480px;
+  padding-top: var(--safe-area-inset-top, 0px);
+  padding-bottom: var(--safe-area-inset-bottom, 0px);
+  overscroll-behavior: none;
+  box-shadow: 0 0 50px rgba(0,0,0,0.05);
+  background-color: hsl(var(--background));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-transition {
+  animation: page-fade 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}
+
+/* Global Dark Mode surface & typography harmonization */
+.dark body,
+.dark .bg-\[\#FDFDFD\] {
+  background-color: #090f0c !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .bg-\[\#FDFDFD\]\/90 {
+  background-color: rgba(9, 15, 12, 0.88) !important;
+}
+
+.dark .bg-white {
+  background-color: #111a15 !important;
+}
+
+.dark .bg-white\/95,
+.dark .bg-white\/80,
+.dark .bg-white\/70 {
+  background-color: rgba(17, 26, 21, 0.9) !important;
+}
+
+.dark .bg-slate-50,
+.dark .bg-slate-50\/80,
+.dark .bg-slate-50\/70 {
+  background-color: #16211b !important;
+}
+
+.dark .bg-slate-100,
+.dark .bg-slate-100\/80 {
+  background-color: #1b2821 !important;
+}
+
+.dark .bg-emerald-50,
+.dark .bg-emerald-50\/80,
+.dark .bg-emerald-50\/70 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+
+.dark .bg-blue-50,
+.dark .bg-blue-50\/90 {
+  background-color: rgba(59, 130, 246, 0.14) !important;
+}
+
+.dark .bg-amber-50,
+.dark .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+
+.dark .bg-rose-50,
+.dark .bg-rose-50\/70 {
+  background-color: rgba(244, 63, 94, 0.14) !important;
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-emerald-900,
+.dark .text-emerald-800,
+.dark .text-emerald-700 {
+  color: #34d399 !important;
+}
+
+.dark .text-blue-700 {
+  color: #60a5fa !important;
+}
+
+.dark .text-amber-700 {
+  color: #fbbf24 !important;
+}
+
+.dark .text-rose-700,
+.dark .text-rose-600 {
+  color: #fb7185 !important;
+}
+
+.dark .border-slate-100,
+.dark .border-slate-100\/90,
+.dark .border-slate-100\/80,
+.dark .border-slate-200,
+.dark .border-slate-200\/80 {
+  border-color: #1e2d25 !important;
+}
+
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-100\/80 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e2d25 !important;
+}
+
+.dark .border-emerald-200\/60,
+.dark .border-emerald-200\/70,
+.dark .border-emerald-200\/80 {
+  border-color: rgba(16, 185, 129, 0.25) !important;
+}
+
+.dark .border-rose-100,
+.dark .border-rose-200 {
+  border-color: rgba(244, 63, 94, 0.28) !important;
+}
+
+.dark .border-amber-200 {
+  border-color: rgba(245, 158, 11, 0.28) !important;
+}
+
+.dark input,
+.dark textarea {
+  color-scheme: dark;
+}
+
+.dark svg stop {
+  stop-opacity: 0.14;
+}

@@ -1,0 +1,30 @@
+{
+  "name": "MotoQ — Garasi Digital",
+  "short_name": "MotoQ",
+  "description": "Manajemen perawatan kendaraan, riwayat servis & brankas dokumen",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFDFD",
+  "theme_color": "#0B2F1B",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
