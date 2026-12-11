@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/MotoQ-Offline.apk">
+  <a href="https://github.com/nrz0097/motoq-offline/releases/latest/download/MotoQ-Offline.apk">
     <img src="https://img.shields.io/badge/Download-APK%20Android%20(v2.0.0)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Download MotoQ Offline APK" />
   </a>
 </p>
@@ -18,9 +18,11 @@
 
 ## Download APK Android
 
-Anda dapat langsung mengunduh file installer Android (`.apk`) dari repositori ini:
+Anda dapat langsung mengunduh file installer Android (`.apk`) dengan 1 klik:
 
-- **Direct Download APK:** [`releases/MotoQ-Offline.apk`](releases/MotoQ-Offline.apk) *(klik tautan lalu pilih **Download raw file** / tombol unduh di kanan atas)*
+- **Direct Download APK (v2.0.0):** [Download MotoQ-Offline.apk](https://github.com/nrz0097/motoq-offline/releases/latest/download/MotoQ-Offline.apk)
+- **Halaman Releases:** [GitHub Releases](https://github.com/nrz0097/motoq-offline/releases)
+- **Alternatif di Repo:** [`releases/MotoQ-Offline.apk`](releases/MotoQ-Offline.apk)
 
 ### Cara Install di Android
 1. Unduh file `MotoQ-Offline.apk` ke ponsel Android Anda.
@@ -101,8 +103,8 @@ Anda dapat langsung mengunduh file installer Android (`.apk`) dari repositori in
 ### Langkah-langkah
 ```bash
 # 1. Clone repositori
-git clone <URL_REPO_ANDA>
-cd motoq-public
+git clone https://github.com/nrz0097/motoq-offline.git
+cd motoq-offline
 
 # 2. Install dependensi
 npm install
