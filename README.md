@@ -14,6 +14,9 @@
   </a>
 </p>
 
+> [!WARNING]
+> **Disclaimer (Hasil Vibecoding):** Aplikasi ini dibuat menggunakan metode *vibecoding* (pengembangan berbantuan AI). Oleh karena itu, masih ada kemungkinan terdapat bug, error tak terduga, atau ketidaksempurnaan lainnya. Gunakan secara bijak dan pastikan untuk rutin melakukan **Backup (.json)** agar data Anda tetap aman. Laporan bug atau saran perbaikan dapat disampaikan melalui halaman [Issues](https://github.com/nrz0097/motoq-offline/issues).
+
 ---
 
 ## Download APK Android
