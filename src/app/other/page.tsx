@@ -18,6 +18,7 @@ import {
   SlidersHorizontal,
   Database,
   Info,
+  FileLock2,
   ChevronRight,
   Sun,
   Moon,
@@ -226,6 +227,25 @@ export default function OtherPage() {
           Informasi
         </h2>
         <div className="bg-white border border-slate-100/90 rounded-3xl divide-y divide-slate-100/80 shadow-[0_2px_10px_rgba(0,0,0,0.02)] overflow-hidden">
+          {/* Kebijakan Privasi */}
+          <Link
+            href="/other/privacy"
+            className="flex items-center justify-between p-3.5 hover:bg-slate-50/70 active:bg-slate-50 transition-colors duration-150 group"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+                <FileLock2 className="w-4 h-4 stroke-[2.2px]" />
+              </div>
+              <div className="min-w-0">
+                <h3 className="text-xs font-bold text-slate-900">Kebijakan Privasi</h3>
+                <p className="text-[11px] text-slate-400 truncate">
+                  Penyimpanan lokal, tanpa akun & tanpa cloud
+                </p>
+              </div>
+            </div>
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+          </Link>
+
           {/* Tentang Aplikasi */}
           <Link
             href="/other/about"
