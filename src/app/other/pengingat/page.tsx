@@ -103,13 +103,13 @@ export default function PengingatPage() {
           </span>
         </div>
 
-        <div className="grid gap-2">
+        <div className="flex flex-col gap-2">
           {serviceAlerts.map((alert) => (
             <Link
               key={alert.id}
               href={`/vehicles/detail?id=${alert.id}`}
               className={cn(
-                "p-3.5 rounded-2xl border flex items-center justify-between shadow-xs transition-colors duration-150",
+                "w-full min-w-0 overflow-hidden p-3.5 rounded-2xl border flex items-center justify-between gap-2 shadow-xs transition-colors duration-150",
                 alert.noLog
                   ? "bg-slate-50/70 border-slate-100"
                   : alert.isDue
@@ -117,7 +117,7 @@ export default function PengingatPage() {
                   : "bg-white border-slate-100"
               )}
             >
-              <div className="flex gap-3 items-center min-w-0">
+              <div className="flex flex-1 gap-3 items-center min-w-0">
                 <div
                   className={cn(
                     "w-9 h-9 rounded-xl flex items-center justify-center shrink-0",
@@ -134,7 +134,7 @@ export default function PengingatPage() {
                     <Gauge className="w-4 h-4 stroke-[2.2px]" />
                   )}
                 </div>
-                <div className="min-w-0">
+                <div className="flex-1 min-w-0">
                   <h3 className="font-bold text-xs text-slate-900 truncate">{alert.name}</h3>
                   <p
                     className={cn(
@@ -162,7 +162,7 @@ export default function PengingatPage() {
                         <span
                           key={st.description}
                           className={cn(
-                            "text-[10px] font-semibold px-1.5 py-0.5 rounded-md border",
+                            "max-w-full truncate text-[10px] font-semibold px-1.5 py-0.5 rounded-md border",
                             st.isDue
                               ? "bg-rose-50 text-rose-600 border-rose-200"
                               : "bg-slate-50 text-slate-600 border-slate-200/80"
@@ -199,13 +199,13 @@ export default function PengingatPage() {
         </h2>
 
         {docAlerts.length > 0 ? (
-          <div className="grid gap-2">
+          <div className="flex flex-col gap-2">
             {docAlerts.map((alert) => (
               <Link
                 key={alert.id}
                 href={`/documents/detail?id=${alert.id}`}
                 className={cn(
-                  "p-3.5 rounded-2xl border flex items-center justify-between shadow-xs transition-colors duration-150",
+                  "w-full min-w-0 overflow-hidden p-3.5 rounded-2xl border flex items-center justify-between gap-2 shadow-xs transition-colors duration-150",
                   alert.diffDays < 0
                     ? "bg-rose-50/70 border-rose-200"
                     : alert.diffDays <= 30
@@ -213,7 +213,7 @@ export default function PengingatPage() {
                     : "bg-white border-slate-100"
                 )}
               >
-                <div className="flex gap-3 items-center min-w-0">
+                <div className="flex flex-1 gap-3 items-center min-w-0">
                   <div
                     className={cn(
                       "w-9 h-9 rounded-xl flex items-center justify-center shrink-0",
@@ -226,13 +226,13 @@ export default function PengingatPage() {
                   >
                     <Calendar className="w-4 h-4 stroke-[2.2px]" />
                   </div>
-                  <div className="min-w-0">
+                  <div className="flex-1 min-w-0">
                     <h3 className="font-bold text-xs text-slate-900 truncate">
                       {alert.type} • {alert.vehicleName}
                     </h3>
                     <p
                       className={cn(
-                        "text-[11px] font-semibold mt-0.5",
+                        "text-[11px] font-semibold mt-0.5 truncate",
                         alert.diffDays < 0
                           ? "text-rose-600"
                           : alert.diffDays <= 30
