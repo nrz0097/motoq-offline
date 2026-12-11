@@ -5,7 +5,7 @@ import { BottomNav } from "@/components/bottom-nav";
 import { StickyHeader } from "@/components/sticky-header";
 import { BackButton } from "@/components/back-button";
 import { PageWaveBackground } from "@/components/page-wave-background";
-import { ShieldCheck, Database, FileLock2, ChevronRight } from "lucide-react";
+import { ShieldCheck, Database, FileLock2, ChevronRight, AlertTriangle } from "lucide-react";
 
 export default function AboutPage() {
   return (
@@ -61,6 +61,18 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
+
+          <div className="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <div className="w-8 h-8 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+              <AlertTriangle className="w-4 h-4 stroke-[2.2px]" />
+            </div>
+            <div>
+              <h3 className="text-xs font-bold text-amber-700">Catatan Pengembangan (Vibecoding)</h3>
+              <p className="text-[11px] text-slate-600 leading-snug mt-0.5">
+                Aplikasi ini dibuat menggunakan metode vibecoding (berbantuan AI), sehingga masih ada kemungkinan terdapat bug, error tak terduga, atau ketidaksempurnaan lainnya. Pastikan rutin melakukan backup (.json) agar data Anda tetap aman.
+              </p>
+            </div>
+          </div>
         </div>
 
         <Link
@@ -78,7 +90,7 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] shrink-0" />
+          <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] shrink-0" />
         </Link>
 
         <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">

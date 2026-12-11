@@ -134,7 +134,7 @@ export default function VehiclesPage() {
           onClick={() => setIsFilterOpen(true)}
           aria-label="Urutkan unit"
           className={cn(
-            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[colors,transform] duration-150 active:scale-95 shadow-xs",
+            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[color,background-color,border-color,transform] duration-150 active:scale-95 shadow-xs",
             sortBy !== "newest"
               ? "bg-[#0B2F1B] text-white border-[#0B2F1B]"
               : "bg-white text-slate-600 border-slate-200/80 hover:border-slate-300"
@@ -193,7 +193,7 @@ export default function VehiclesPage() {
                   </span>
                   <span className="text-[10px] font-mono font-semibold text-slate-600 whitespace-nowrap">
                     {(vehicle.lastOdometer || 0).toLocaleString("id-ID")}{" "}
-                    <span className="text-[9px] font-sans text-slate-400 font-normal">km</span>
+                    <span className="text-[10px] font-sans text-slate-400 font-normal">km</span>
                   </span>
                 </div>
               </div>

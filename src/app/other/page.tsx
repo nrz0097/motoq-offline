@@ -93,7 +93,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
 
           {/* 3. Riwayat Servis */}
@@ -112,7 +112,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
 
           {/* 4. Catatan BBM */}
@@ -131,7 +131,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
 
           {/* 5. Analisa (Grafik Biaya Servis & Konsumsi BBM) */}
@@ -150,7 +150,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
         </div>
       </section>
@@ -177,7 +177,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
 
           {/* Tema Aplikasi */}
@@ -197,7 +197,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </button>
 
           {/* 4. Manajemen Database */}
@@ -216,7 +216,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
         </div>
       </section>
@@ -243,7 +243,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
 
           {/* Tentang Aplikasi */}
@@ -262,7 +262,7 @@ export default function OtherPage() {
                 </p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+            <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
           </Link>
         </div>
       </section>

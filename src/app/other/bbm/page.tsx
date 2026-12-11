@@ -189,7 +189,7 @@ function BbmContent() {
           <Link
             href="/other/analisa"
             aria-label="Buka Analisa"
-            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150"
+            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             <BarChart3 className="w-4 h-4 text-indigo-600 stroke-[2.2px]" />
           </Link>
@@ -234,7 +234,7 @@ function BbmContent() {
           onClick={() => setIsFilterOpen(true)}
           aria-label="Filter catatan BBM"
           className={cn(
-            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[colors,transform] duration-150 active:scale-95 shadow-xs",
+            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[color,background-color,border-color,transform] duration-150 active:scale-95 shadow-xs",
             hasActiveFilters
               ? "bg-[#0B2F1B] text-white border-[#0B2F1B]"
               : "bg-white text-slate-600 border-slate-200/80 hover:border-slate-300"
@@ -266,12 +266,12 @@ function BbmContent() {
                       {item.liters.toLocaleString("id-ID")} Liter
                     </span>
                     {item.fuelType && (
-                      <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-md bg-amber-50 text-amber-700">
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-50 text-amber-700">
                         {item.fuelType}
                       </span>
                     )}
                     {item.isFullTank && (
-                      <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700">
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700">
                         Full
                       </span>
                     )}

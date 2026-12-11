@@ -276,7 +276,7 @@ export function FuelLogFormFullscreen({
             type="button"
             onClick={onClose}
             disabled={isSubmitting}
-            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150 disabled:opacity-50 shrink-0"
+            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 disabled:opacity-50 shrink-0"
             aria-label="Kembali"
           >
             <ArrowLeft className="w-4 h-4 stroke-[2.5px]" />
@@ -439,7 +439,7 @@ export function FuelLogFormFullscreen({
             variant="outline"
             onClick={onClose}
             disabled={isSubmitting}
-            className="h-11 rounded-2xl border-slate-200 text-slate-700 hover:bg-slate-50 font-bold text-xs shadow-xs active:scale-95 transition-[colors,transform] duration-150"
+            className="h-11 rounded-2xl border-slate-200 text-slate-700 hover:bg-slate-50 font-bold text-xs shadow-xs active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             Batal
           </Button>
@@ -447,7 +447,7 @@ export function FuelLogFormFullscreen({
           <Button
             type="submit"
             disabled={isSubmitting}
-            className="h-11 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white font-bold text-xs shadow-md shadow-emerald-950/20 active:scale-95 transition-[colors,transform] duration-150 flex items-center justify-center gap-2"
+            className="h-11 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white font-bold text-xs shadow-md shadow-emerald-950/20 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 flex items-center justify-center gap-2"
           >
             {isSubmitting ? (
               <>
@@ -607,23 +607,23 @@ export function FuelLogFormFullscreen({
                         Rp {ft.pricePerLiter.toLocaleString("id-ID")} / liter
                       </p>
                     </div>
-                    <div className="flex items-center gap-1 shrink-0">
+                    <div className="flex items-center gap-1.5 shrink-0">
                       {isSelected && <Check className="w-4 h-4 text-emerald-600 mr-1" />}
                       <button
                         type="button"
                         onClick={(e) => openEditFuelTypeForm(ft, e)}
-                        className="w-7 h-7 rounded-lg flex items-center justify-center text-slate-400 hover:text-slate-700 hover:bg-slate-100"
+                        className="w-9 h-9 rounded-xl flex items-center justify-center text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors"
                         aria-label="Edit harga BBM"
                       >
-                        <Edit3 className="w-3.5 h-3.5" />
+                        <Edit3 className="w-4 h-4" />
                       </button>
                       <button
                         type="button"
                         onClick={(e) => handleDeleteFuelType(ft, e)}
-                        className="w-7 h-7 rounded-lg flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50"
+                        className="w-9 h-9 rounded-xl flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition-colors"
                         aria-label="Hapus tipe BBM"
                       >
-                        <Trash2 className="w-3.5 h-3.5" />
+                        <Trash2 className="w-4 h-4" />
                       </button>
                     </div>
                   </div>

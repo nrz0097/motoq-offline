@@ -185,7 +185,7 @@ export function VehicleFuelSection({
                     {item.liters.toLocaleString("id-ID")} L
                   </span>
                   {item.isFullTank && (
-                    <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700">
+                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700">
                       Full
                     </span>
                   )}
@@ -201,10 +201,10 @@ export function VehicleFuelSection({
               <button
                 type="button"
                 onClick={() => handleDelete(item.id)}
-                className="w-7 h-7 rounded-lg flex items-center justify-center text-slate-300 hover:text-rose-600 hover:bg-rose-50 transition-colors shrink-0"
+                className="w-9 h-9 rounded-xl flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition-colors shrink-0"
                 aria-label="Hapus catatan BBM"
               >
-                <Trash2 className="w-3.5 h-3.5" />
+                <Trash2 className="w-4 h-4" />
               </button>
             </div>
           ))}

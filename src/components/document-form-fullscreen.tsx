@@ -221,7 +221,7 @@ export function DocumentFormFullscreen({
             type="button"
             onClick={onClose}
             disabled={isSubmitting}
-            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150 disabled:opacity-50 shrink-0"
+            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 disabled:opacity-50 shrink-0"
             aria-label="Kembali"
           >
             <ArrowLeft className="w-4 h-4 stroke-[2.5px]" />
@@ -393,7 +393,7 @@ export function DocumentFormFullscreen({
             variant="outline"
             onClick={onClose}
             disabled={isSubmitting}
-            className="h-11 rounded-2xl border-slate-200 text-slate-700 hover:bg-slate-50 font-bold text-xs shadow-xs active:scale-95 transition-[colors,transform] duration-150"
+            className="h-11 rounded-2xl border-slate-200 text-slate-700 hover:bg-slate-50 font-bold text-xs shadow-xs active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             Batal
           </Button>
@@ -401,7 +401,7 @@ export function DocumentFormFullscreen({
           <Button
             type="submit"
             disabled={isSubmitting}
-            className="h-11 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white font-bold text-xs shadow-md shadow-emerald-950/20 active:scale-95 transition-[colors,transform] duration-150 flex items-center justify-center gap-2"
+            className="h-11 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white font-bold text-xs shadow-md shadow-emerald-950/20 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 flex items-center justify-center gap-2"
           >
             {isSubmitting ? (
               <>
@@ -554,22 +554,22 @@ export function DocumentFormFullscreen({
                     )}
                   >
                     <span className="text-xs font-bold truncate pr-2">{cat.name}</span>
-                    <div className="flex items-center gap-1 shrink-0">
+                    <div className="flex items-center gap-1.5 shrink-0">
                       <button
                         type="button"
                         onClick={(e) => openEditCatForm(cat, e)}
                         aria-label={`Edit ${cat.name}`}
-                        className="w-7 h-7 rounded-xl bg-slate-100/80 text-slate-500 hover:text-slate-900 flex items-center justify-center transition-colors"
+                        className="w-9 h-9 rounded-xl bg-slate-100/80 text-slate-500 hover:text-slate-900 flex items-center justify-center transition-colors"
                       >
-                        <Edit3 className="w-3.5 h-3.5" />
+                        <Edit3 className="w-4 h-4" />
                       </button>
                       <button
                         type="button"
                         onClick={(e) => handleDeleteCategory(cat, e)}
                         aria-label={`Hapus ${cat.name}`}
-                        className="w-7 h-7 rounded-xl bg-rose-50 text-rose-500 hover:bg-rose-100 flex items-center justify-center transition-colors"
+                        className="w-9 h-9 rounded-xl bg-rose-50 text-rose-500 hover:bg-rose-100 flex items-center justify-center transition-colors"
                       >
-                        <Trash2 className="w-3.5 h-3.5" />
+                        <Trash2 className="w-4 h-4" />
                       </button>
                     </div>
                   </div>

@@ -212,7 +212,7 @@ export function SplashAndOnboarding() {
         <Button
           type="button"
           onClick={handleNext}
-          className="w-full h-12 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white text-xs font-bold shadow-md shadow-emerald-950/20 flex items-center justify-center gap-2 active:scale-[0.98] transition-[colors,transform] duration-150"
+          className="w-full h-12 rounded-2xl bg-[#0B2F1B] hover:bg-[#072012] text-white text-xs font-bold shadow-md shadow-emerald-950/20 flex items-center justify-center gap-2 active:scale-[0.98] transition-[color,background-color,border-color,transform] duration-150"
         >
           <span>{isLast ? "Mulai Sekarang" : "Lanjut"}</span>
           <ArrowRight className="w-4 h-4 text-emerald-400" />

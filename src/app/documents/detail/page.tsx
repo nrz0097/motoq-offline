@@ -208,7 +208,7 @@ function DocumentDetailContent() {
           <span className="text-xs font-bold text-slate-900 mt-0.5 truncate max-w-full">
             {doc.type}
           </span>
-          <span className="text-[9px] text-slate-400 font-medium mt-0.5">Dokumen</span>
+          <span className="text-[10px] text-slate-400 font-medium mt-0.5">Dokumen</span>
         </div>
 
         <div className="bg-white border border-slate-100 rounded-2xl p-2.5 flex flex-col items-center justify-center text-center shadow-xs">
@@ -216,7 +216,7 @@ function DocumentDetailContent() {
           <span className="text-xs font-bold text-slate-900 mt-0.5 truncate max-w-full">
             {status.label}
           </span>
-          <span className="text-[9px] text-emerald-600 font-semibold mt-0.5">
+          <span className="text-[10px] text-emerald-600 font-semibold mt-0.5">
             {status.sub}
           </span>
         </div>
@@ -226,7 +226,7 @@ function DocumentDetailContent() {
           <span className="text-xs font-bold text-slate-900 mt-0.5 truncate max-w-full">
             {doc.expirationDate ? formatDate(doc.expirationDate) : "—"}
           </span>
-          <span className="text-[9px] text-slate-400 font-medium mt-0.5">
+          <span className="text-[10px] text-slate-400 font-medium mt-0.5">
             {doc.expirationDate ? "Batas akhir" : "Permanen"}
           </span>
         </div>
@@ -308,7 +308,7 @@ function DocumentDetailContent() {
           <h3 className="text-xs font-bold text-slate-800 px-1">Unit Terkait</h3>
           <Link
             href={`/vehicles/detail?id=${vehicle.id}`}
-            className="flex items-center justify-between p-3 bg-white border border-slate-100 rounded-2xl shadow-xs hover:border-emerald-200 transition-[colors,transform] duration-150 group active:scale-[0.99]"
+            className="flex items-center justify-between p-3 bg-white border border-slate-100 rounded-2xl shadow-xs hover:border-emerald-200 transition-[color,background-color,border-color,transform] duration-150 group active:scale-[0.99]"
           >
             <div className="flex items-center gap-3 min-w-0">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
@@ -338,7 +338,7 @@ function DocumentDetailContent() {
           <button
             type="button"
             onClick={() => setIsEditModalOpen(true)}
-            className="h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-[colors,transform] duration-150"
+            className="h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             <Edit3 className="w-3.5 h-3.5 text-slate-600 stroke-[2px]" />
             <span>Edit Dokumen</span>
@@ -347,7 +347,7 @@ function DocumentDetailContent() {
           <button
             type="button"
             onClick={handleDeleteDoc}
-            className="h-10 rounded-2xl bg-rose-50 border border-rose-100 text-rose-700 hover:bg-rose-100 font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-[colors,transform] duration-150"
+            className="h-10 rounded-2xl bg-rose-50 border border-rose-100 text-rose-700 hover:bg-rose-100 font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             <Trash2 className="w-3.5 h-3.5 text-rose-600 stroke-[2px]" />
             <span>Hapus Dokumen</span>

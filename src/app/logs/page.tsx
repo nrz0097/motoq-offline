@@ -317,14 +317,14 @@ function LogsPageContent() {
           <Link
             href="/other/analisa"
             aria-label="Buka Analisa"
-            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150"
+            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
           >
             <BarChart3 className="w-4 h-4 text-indigo-600 stroke-[2.2px]" />
           </Link>
           {logs.length > 0 && (
             <button
               onClick={openAddModal}
-              className="bg-[#0B2F1B] hover:bg-[#072012] text-white rounded-2xl px-3.5 h-9 text-xs font-bold flex items-center gap-1.5 shadow-sm shadow-emerald-950/20 active:scale-95 transition-[transform,colors] duration-150"
+              className="bg-[#0B2F1B] hover:bg-[#072012] text-white rounded-2xl px-3.5 h-9 text-xs font-bold flex items-center gap-1.5 shadow-sm shadow-emerald-950/20 active:scale-95 transition-[color,background-color,border-color,transform] duration-150"
             >
               <Plus className="w-3.5 h-3.5 text-emerald-400 stroke-[2.5px]" />
               <span>Catat</span>
@@ -361,7 +361,7 @@ function LogsPageContent() {
           onClick={() => setIsFilterOpen(true)}
           aria-label="Filter riwayat servis"
           className={cn(
-            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[colors,transform] duration-150 active:scale-95 shadow-xs",
+            "w-10 h-10 rounded-2xl border flex items-center justify-center shrink-0 relative transition-[color,background-color,border-color,transform] duration-150 active:scale-95 shadow-xs",
             hasActiveFilters
               ? "bg-[#0B2F1B] text-white border-[#0B2F1B]"
               : "bg-white text-slate-600 border-slate-200/80 hover:border-slate-300"
@@ -399,7 +399,7 @@ function LogsPageContent() {
                   </div>
                 </div>
 
-                <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[colors,transform] duration-150 shrink-0" />
+                <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-[color,background-color,border-color,transform] duration-150 shrink-0" />
               </div>
 
               {/* Compact Meta Row */}

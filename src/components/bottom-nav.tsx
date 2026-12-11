@@ -54,7 +54,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
           href="/"
           aria-label="Beranda"
           className={cn(
-            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[colors,transform] duration-150",
+            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[color,background-color,border-color,transform] duration-150",
             isHome
               ? "bg-white/15 text-white shadow-inner"
               : "text-white/70 hover:text-white hover:bg-white/10 active:scale-95"
@@ -68,7 +68,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
           href="/vehicles"
           aria-label="Unit Motor"
           className={cn(
-            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[colors,transform] duration-150",
+            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[color,background-color,border-color,transform] duration-150",
             isUnit
               ? "bg-white/15 text-white shadow-inner"
               : "text-white/70 hover:text-white hover:bg-white/10 active:scale-95"
@@ -84,7 +84,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
           aria-label="Catat Servis atau BBM"
           className="group flex items-center justify-center"
         >
-          <div className="w-12 h-12 rounded-full bg-emerald-400 hover:bg-emerald-300 text-[#0B2F1B] flex items-center justify-center shadow-md shadow-emerald-950/40 active:scale-90 transition-[transform,colors] duration-150 group-hover:scale-105">
+          <div className="w-12 h-12 rounded-full bg-emerald-400 hover:bg-emerald-300 text-[#0B2F1B] flex items-center justify-center shadow-md shadow-emerald-950/40 active:scale-90 transition-[color,background-color,border-color,transform] duration-150 group-hover:scale-105">
             <Plus className="w-6 h-6 stroke-[3px] text-[#0B2F1B]" />
           </div>
         </button>
@@ -94,7 +94,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
           href="/documents"
           aria-label="Dokumen"
           className={cn(
-            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[colors,transform] duration-150",
+            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[color,background-color,border-color,transform] duration-150",
             isDocument
               ? "bg-white/15 text-white shadow-inner"
               : "text-white/70 hover:text-white hover:bg-white/10 active:scale-95"
@@ -108,7 +108,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
           href="/other"
           aria-label="Menu Lainnya"
           className={cn(
-            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[colors,transform] duration-150",
+            "flex items-center justify-center w-11 h-11 rounded-2xl transition-[color,background-color,border-color,transform] duration-150",
             isOther
               ? "bg-white/15 text-white shadow-inner"
               : "text-white/70 hover:text-white hover:bg-white/10 active:scale-95"
@@ -123,6 +123,7 @@ export function BottomNav({ activeTab }: BottomNavProps = {}) {
         <SheetContent
           side="bottom"
           className="mx-auto max-w-[480px] rounded-t-3xl px-5 pt-3 pb-6 bg-white border-t border-slate-100 data-[state=open]:duration-200 data-[state=closed]:duration-150"
+          style={{ paddingBottom: "calc(1.5rem + var(--safe-area-inset-bottom, 0px))" }}
         >
           <div className="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-3" />
 

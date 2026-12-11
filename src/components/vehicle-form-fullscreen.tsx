@@ -180,7 +180,7 @@ export function VehicleFormFullscreen({
             type="button"
             onClick={onClose}
             disabled={isSubmitting}
-            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150 disabled:opacity-50 shrink-0"
+            className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 disabled:opacity-50 shrink-0"
             aria-label="Kembali"
           >
             <ArrowLeft className="w-4 h-4 stroke-[2.5px]" />

@@ -284,7 +284,7 @@ function VehicleDetailContent() {
               }
             }
           }}
-          className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[colors,transform] duration-150 shrink-0"
+          className="w-9 h-9 rounded-2xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center text-slate-700 hover:bg-slate-50 active:scale-95 transition-[color,background-color,border-color,transform] duration-150 shrink-0"
         >
           <Share2 className="w-4 h-4 stroke-[2.2px]" />
         </button>
@@ -342,7 +342,7 @@ function VehicleDetailContent() {
           <span className="text-xs font-bold font-mono text-slate-900 mt-0.5 truncate max-w-full">
             {(vehicle.lastOdometer || 0).toLocaleString("id-ID")}
           </span>
-          <span className="text-[9px] text-emerald-600 font-semibold mt-0.5">Update KM</span>
+          <span className="text-[10px] text-emerald-600 font-semibold mt-0.5">Update KM</span>
         </div>
 
         {/* Riwayat Servis */}
@@ -354,7 +354,7 @@ function VehicleDetailContent() {
           <span className="text-xs font-bold text-slate-900 mt-0.5">
             {serviceLogsCount} Catatan
           </span>
-          <span className="text-[9px] text-slate-400 font-medium mt-0.5">Lihat Log</span>
+          <span className="text-[10px] text-slate-400 font-medium mt-0.5">Lihat Log</span>
         </Link>
 
         {/* Dokumen */}
@@ -366,7 +366,7 @@ function VehicleDetailContent() {
           <span className="text-xs font-bold text-slate-900 mt-0.5">
             {docsCount} Berkas
           </span>
-          <span className="text-[9px] text-slate-400 font-medium mt-0.5">Brankas</span>
+          <span className="text-[10px] text-slate-400 font-medium mt-0.5">Brankas</span>
         </Link>
       </section>
 
