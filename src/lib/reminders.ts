@@ -191,6 +191,7 @@ export const DOC_MILESTONES = [30, 7, 3, 2, 1, 0] as const;
 
 const SETTINGS_KEY = "motoq_reminder_settings";
 const LAST_NOTIFIED_DATE_KEY = "motoq_last_notified_date";
+const INITIAL_PERM_REQUESTED_KEY = "motoq_initial_notif_perm_requested";
 
 export const DEFAULT_REMINDER_SETTINGS: ReminderSettings = {
   enabled: true,
@@ -265,6 +266,40 @@ export async function requestNotificationPermission(): Promise<boolean> {
 
   const res = await Notification.requestPermission();
   return res === "granted";
+}
+
+/**
+ * Minta izin notifikasi & alarm tepat waktu (Android 12+) sekali saja
+ * saat aplikasi pertama kali dibuka setelah diinstall.
+ */
+export async function requestInitialAndroidNotificationPermissions(): Promise<void> {
+  if (typeof window === "undefined" || !Capacitor.isNativePlatform()) return;
+  if (localStorage.getItem(INITIAL_PERM_REQUESTED_KEY) === "true") return;
+
+  // Tandai lebih dulu agar tidak berulang jika activity restart saat kembali dari layar pengaturan alarm
+  localStorage.setItem(INITIAL_PERM_REQUESTED_KEY, "true");
+
+  try {
+    await ensureReminderChannel();
+
+    const perm = await LocalNotifications.checkPermissions();
+    let isNotifGranted = perm.display === "granted";
+
+    if (!isNotifGranted) {
+      const requested = await LocalNotifications.requestPermissions();
+      isNotifGranted = requested.display === "granted";
+    }
+
+    if (isNotifGranted) {
+      const exactStatus = await LocalNotifications.checkExactNotificationSetting().catch(() => null);
+      if (exactStatus && exactStatus.exact_alarm !== "granted") {
+        await LocalNotifications.changeExactNotificationSetting().catch(() => null);
+      }
+    }
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err);
+    addAppLog("warn", `Gagal meminta izin awal notifikasi/alarm: ${msg}`, undefined, "reminders");
+  }
 }
 
 export async function sendImmediateNotification(

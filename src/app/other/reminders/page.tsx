@@ -53,7 +53,15 @@ export default function RemindersSettingsPage() {
   };
 
   const handleToggleMasterNotification = async (checked: boolean) => {
-    if (checked && permStatus !== "granted") {
+    if (!checked) {
+      await updateSettings({ enabled: false });
+      toast({
+        title: "Notifikasi Dinonaktifkan",
+      });
+      return;
+    }
+
+    if (permStatus !== "granted") {
       const granted = await requestNotificationPermission();
       const updatedPerm = await getNotificationPermissionStatus();
       setPermStatus(updatedPerm);
@@ -66,9 +74,9 @@ export default function RemindersSettingsPage() {
         return;
       }
     }
-    await updateSettings({ enabled: checked });
+    await updateSettings({ enabled: true });
     toast({
-      title: checked ? "Push Notification Lokal Aktif" : "Notifikasi Dinonaktifkan",
+      title: "Push Notification Lokal Aktif",
     });
   };
 
@@ -145,7 +153,7 @@ export default function RemindersSettingsPage() {
             </p>
           </div>
           <Switch
-            checked={settings.enabled && permStatus !== "denied"}
+            checked={settings.enabled && permStatus === "granted"}
             onCheckedChange={handleToggleMasterNotification}
           />
         </div>

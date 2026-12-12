@@ -3,7 +3,11 @@
 import React, { useEffect } from "react";
 import { runMigrations } from "@/db";
 import { seedDummyData } from "@/lib/seed";
-import { syncScheduledNotifications, checkAndFireWebNotifications } from "@/lib/reminders";
+import {
+  syncScheduledNotifications,
+  checkAndFireWebNotifications,
+  requestInitialAndroidNotificationPermissions,
+} from "@/lib/reminders";
 import { getSavedTheme, applyTheme } from "@/lib/theme";
 import { initGlobalErrorCapture } from "@/lib/logger";
 import { SplashAndOnboarding } from "@/components/splash-and-onboarding";
@@ -32,6 +36,7 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
         await seedDummyData(false);
       }
       await runMigrations();
+      await requestInitialAndroidNotificationPermissions();
       await syncScheduledNotifications();
     };
     initApp();
